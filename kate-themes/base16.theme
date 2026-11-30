@@ -1,0 +1,203 @@
+{
+    "custom-styles": {
+        "GCCExtensions": {
+            "GNU Macros": {
+                "selected-text-color": "#a16946",
+                "text-color": "#a16946"
+            }
+        },
+        "ISO C++": {
+            "Attribute": {
+                "bold": true,
+                "italic": false
+            },
+            "CONSTS/MACROS": {
+                "selected-text-color": "#a16946",
+                "text-color": "#a16946"
+            },
+            "Region Marker": {
+                "text-color": "#86c1b9"
+            },
+            "Standard Attribute": {
+                "bold": true,
+                "italic": false
+            },
+            "Standard Macros": {
+                "selected-text-color": "#a16946",
+                "text-color": "#a16946"
+            },
+            "Type Modifiers": {
+                "selected-text-color": "#f7ca88",
+                "text-color": "#f7ca88"
+            }
+        }
+    },
+    "editor-colors": {
+        "BackgroundColor": "#181818",
+        "BracketMatching": "#ba8baf",
+        "CodeFolding": "#282828",
+        "CurrentLine": "#282828",
+        "CurrentLineNumber": "#b8b8b8",
+        "IconBorder": "#181818",
+        "IndentationLine": "#383838",
+        "LineNumbers": "#585858",
+        "MarkBookmark": "#7cafc2",
+        "MarkBreakpointActive": "#ab4642",
+        "MarkBreakpointDisabled": "#ba8baf",
+        "MarkBreakpointReached": "#f7ca88",
+        "MarkError": "#ab4642",
+        "MarkExecution": "#585858",
+        "MarkWarning": "#dc9656",
+        "ModifiedLines": "#dc9656",
+        "ReplaceHighlight": "#f7ca88",
+        "SavedLines": "#a1b56c",
+        "SearchHighlight": "#383838",
+        "Separator": "#383838",
+        "SpellChecking": "#ab4642",
+        "TabMarker": "#585858",
+        "TemplateBackground": "#282828",
+        "TemplateFocusedPlaceholder": "#383838",
+        "TemplatePlaceholder": "#383838",
+        "TemplateReadOnlyPlaceholder": "#585858",
+        "TextSelection": "#383838",
+        "WordWrapMarker": "#383838"
+    },
+    "metadata": {
+        "name": "Base16 Default Dark",
+        "revision": 1
+    },
+    "text-styles": {
+        "Alert": {
+            "background-color": "#383838",
+            "bold": true,
+            "selected-text-color": "#ab4642",
+            "text-color": "#ab4642"
+        },
+        "Annotation": {
+            "selected-text-color": "#a1b56c",
+            "text-color": "#a1b56c"
+        },
+        "Attribute": {
+            "bold": true,
+            "selected-text-color": "#86c1b9",
+            "text-color": "#86c1b9"
+        },
+        "BaseN": {
+            "selected-text-color": "#dc9656",
+            "text-color": "#dc9656"
+        },
+        "BuiltIn": {
+            "selected-text-color": "#7cafc2",
+            "text-color": "#7cafc2"
+        },
+        "Char": {
+            "selected-text-color": "#a1b56c",
+            "text-color": "#a1b56c"
+        },
+        "Comment": {
+            "selected-text-color": "#585858",
+            "text-color": "#585858"
+        },
+        "CommentVar": {
+            "selected-text-color": "#b8b8b8",
+            "text-color": "#b8b8b8"
+        },
+        "Constant": {
+            "selected-text-color": "#dc9656",
+            "text-color": "#dc9656"
+        },
+        "ControlFlow": {
+            "bold": true,
+            "selected-text-color": "#ba8baf",
+            "text-color": "#ba8baf"
+        },
+        "DataType": {
+            "selected-text-color": "#f7ca88",
+            "text-color": "#f7ca88"
+        },
+        "DecVal": {
+            "selected-text-color": "#dc9656",
+            "text-color": "#dc9656"
+        },
+        "Documentation": {
+            "selected-text-color": "#7cafc2",
+            "text-color": "#7cafc2"
+        },
+        "Error": {
+            "selected-text-color": "#ab4642",
+            "text-color": "#ab4642",
+            "underline": true
+        },
+        "Extension": {
+            "bold": true,
+            "selected-text-color": "#7cafc2",
+            "text-color": "#7cafc2"
+        },
+        "Float": {
+            "selected-text-color": "#dc9656",
+            "text-color": "#dc9656"
+        },
+        "Function": {
+            "selected-text-color": "#7cafc2",
+            "text-color": "#7cafc2"
+        },
+        "Import": {
+            "selected-text-color": "#a1b56c",
+            "text-color": "#a1b56c"
+        },
+        "Information": {
+            "selected-text-color": "#86c1b9",
+            "text-color": "#86c1b9"
+        },
+        "Keyword": {
+            "bold": true,
+            "selected-text-color": "#ba8baf",
+            "text-color": "#ba8baf"
+        },
+        "Normal": {
+            "selected-text-color": "#d8d8d8",
+            "text-color": "#d8d8d8"
+        },
+        "Operator": {
+            "selected-text-color": "#b8b8b8",
+            "text-color": "#b8b8b8"
+        },
+        "Others": {
+            "selected-text-color": "#86c1b9",
+            "text-color": "#86c1b9"
+        },
+        "Preprocessor": {
+            "selected-text-color": "#a16946",
+            "text-color": "#a16946"
+        },
+        "RegionMarker": {
+            "background-color": "#282828",
+            "selected-text-color": "#86c1b9",
+            "text-color": "#86c1b9"
+        },
+        "SpecialChar": {
+            "selected-text-color": "#86c1b9",
+            "text-color": "#86c1b9"
+        },
+        "SpecialString": {
+            "selected-text-color": "#a1b56c",
+            "text-color": "#a1b56c"
+        },
+        "String": {
+            "selected-text-color": "#a1b56c",
+            "text-color": "#a1b56c"
+        },
+        "Variable": {
+            "selected-text-color": "#ab4642",
+            "text-color": "#ab4642"
+        },
+        "VerbatimString": {
+            "selected-text-color": "#a1b56c",
+            "text-color": "#a1b56c"
+        },
+        "Warning": {
+            "selected-text-color": "#dc9656",
+            "text-color": "#dc9656"
+        }
+    }
+}

@@ -1,0 +1,559 @@
+// Kanagawa Wave Theme for Telegram Desktop
+// Based on Kanagawa Wave color palette
+// Created for Windows
+
+// Kanagawa Wave Colors
+KANAGAWA_BG: #1F1F28;
+KANAGAWA_BG_STORM: #2A2A37;
+KANAGAWA_FG: #DCD7BA;
+KANAGAWA_FG_DARK: #C8C093;
+KANAGAWA_FG_DARKER: #9CABCA;
+KANAGAWA_COMMENT: #727169;
+KANAGAWA_BLUE: #7E9CD8;
+KANAGAWA_PURPLE: #957FB8;
+KANAGAWA_CYAN: #7AA89F;
+KANAGAWA_GREEN: #98BB6C;
+KANAGAWA_YELLOW: #E6C384;
+KANAGAWA_ORANGE: #FFA066;
+KANAGAWA_RED: #E46876;
+
+// Window
+windowBg: #16161D;
+windowFg: KANAGAWA_FG;
+windowBgOver: KANAGAWA_BG_STORM;
+windowBgRipple: #363646;
+windowFgOver: KANAGAWA_FG;
+windowSubTextFg: KANAGAWA_FG_DARK;
+windowSubTextFgOver: KANAGAWA_FG;
+windowBoldFg: KANAGAWA_FG;
+windowBoldFgOver: KANAGAWA_FG;
+windowBgActive: KANAGAWA_BG_STORM;
+windowFgActive: KANAGAWA_BLUE;
+windowActiveTextFg: KANAGAWA_BLUE;
+windowShadowFg: #00000090;
+windowShadowFgFallback: #00000090;
+
+// Sidebar (папки)
+sideBarBg: #16161D;
+leftColumnBg: #16161D;
+foldersCategoryBg: #16161D;
+foldersCategoryBgOver: KANAGAWA_BG_STORM;
+foldersCategoryBgActive: KANAGAWA_BG_STORM;
+foldersCategoryFg: KANAGAWA_FG_DARK;
+foldersCategoryFgOver: KANAGAWA_FG;
+foldersCategoryFgActive: KANAGAWA_FG;
+sideBarIconFg: KANAGAWA_FG_DARK;
+sideBarIconFgOver: KANAGAWA_FG;
+sideBarIconFgActive: KANAGAWA_BLUE;
+sideBarTextFg: KANAGAWA_FG_DARK;
+sideBarTextFgOver: KANAGAWA_FG;
+sideBarTextFgActive: KANAGAWA_FG;
+sideBarBadgeBg: KANAGAWA_BLUE;
+sideBarBadgeBgMuted: KANAGAWA_COMMENT;
+sideBarBadgeFg: #ffffff;
+
+// Filter tabs (вкладки фильтров)
+filterTabsBg: #16161D;
+filterTabsActiveBg: KANAGAWA_BG_STORM;
+filterTabsActiveTextFg: KANAGAWA_FG;
+filterTabsInactiveTextFg: KANAGAWA_FG_DARK;
+
+// Navigation
+navigationBg: #16161D;
+navigationFg: KANAGAWA_FG_DARK;
+
+// Buttons
+activeButtonBg: #2D4F67;
+activeButtonBgOver: #36566F;
+activeButtonBgRipple: #54546D;
+activeButtonFg: #ffffff;
+activeButtonFgOver: #ffffff;
+activeButtonSecondaryFg: #ffffff;
+activeButtonSecondaryFgOver: #ffffff;
+
+attentionButtonBg: KANAGAWA_RED;
+attentionButtonBgOver: #F08080;
+attentionButtonBgRipple: #FF5D62;
+attentionButtonFg: #ffffff;
+attentionButtonFgOver: #ffffff;
+
+lightButtonBg: #2D4F67;
+lightButtonBgOver: #36566F;
+lightButtonBgRipple: #54546D;
+lightButtonFg: #ffffff;
+lightButtonFgOver: #ffffff;
+
+outlineButtonBg: #2D4F67;
+outlineButtonBgOver: #36566F;
+outlineButtonBgRipple: #54546D;
+outlineButtonOutlineFg: KANAGAWA_BLUE;
+
+// Menu
+menuBg: KANAGAWA_BG_STORM;
+menuBgOver: #223249;
+menuBgRipple: #363646;
+menuIconFg: KANAGAWA_FG_DARK;
+menuIconFgOver: KANAGAWA_FG;
+menuSubmenuArrowFg: KANAGAWA_FG_DARK;
+menuFgDisabled: KANAGAWA_COMMENT;
+menuSeparatorFg: #363646;
+
+// Boxes
+boxBg: #16161D;
+boxTextFg: KANAGAWA_FG;
+boxTextFgGood: KANAGAWA_GREEN;
+boxTextFgError: KANAGAWA_RED;
+boxTitleFg: KANAGAWA_FG;
+boxSearchBg: #16161D;
+boxTitleAdditionalFg: KANAGAWA_FG_DARK;
+boxTitleCloseFg: KANAGAWA_FG_DARK;
+boxTitleCloseFgOver: KANAGAWA_FG;
+
+// Layer
+layerBg: #00000070;
+
+// Cancel
+cancelIconFg: KANAGAWA_FG_DARK;
+cancelIconFgOver: KANAGAWA_FG;
+
+// Input
+filterInputBorderFg: KANAGAWA_BLUE;
+filterInputInactiveBg: #16161D;
+inputBorderFg: #16161D;
+activeLineFg: KANAGAWA_BLUE;
+activeLineFgError: KANAGAWA_RED;
+placeholderFg: KANAGAWA_COMMENT;
+placeholderFgActive: KANAGAWA_FG_DARK;
+
+// Title
+titleBg: KANAGAWA_BG;
+titleBgActive: KANAGAWA_BG;
+titleButtonBg: KANAGAWA_BG;
+titleButtonBgActive: KANAGAWA_BG;
+titleButtonBgOver: KANAGAWA_BG_STORM;
+titleButtonBgActiveOver: KANAGAWA_BG_STORM;
+titleButtonCloseBg: KANAGAWA_BG;
+titleButtonCloseBgActive: KANAGAWA_BG;
+titleButtonCloseBgOver: KANAGAWA_RED;
+titleButtonCloseBgActiveOver: KANAGAWA_RED;
+titleButtonFg: KANAGAWA_FG_DARK;
+titleButtonFgActive: KANAGAWA_FG_DARK;
+titleButtonFgOver: KANAGAWA_FG;
+titleButtonFgActiveOver: KANAGAWA_FG;
+titleButtonCloseFg: KANAGAWA_FG_DARK;
+titleButtonCloseFgActive: KANAGAWA_FG_DARK;
+titleButtonCloseFgOver: #ffffff;
+titleButtonCloseFgActiveOver: #ffffff;
+titleFg: #ffffff;
+titleFgActive: #ffffff;
+titleShadow: #00000090;
+
+// Dialogs
+dialogsBg: #16161D;
+dialogsNameFg: KANAGAWA_FG;
+dialogsChatIconFg: KANAGAWA_FG_DARK;
+dialogsDateFg: KANAGAWA_FG_DARK;
+dialogsTextFg: KANAGAWA_FG_DARKER;
+dialogsTextFgService: KANAGAWA_CYAN;
+dialogsDraftFg: KANAGAWA_RED;
+dialogsVerifiedIconBg: KANAGAWA_BLUE;
+dialogsVerifiedIconFg: #ffffff;
+dialogsSendingIconFg: KANAGAWA_YELLOW;
+dialogsSentIconFg: KANAGAWA_GREEN;
+dialogsUnreadBg: KANAGAWA_BLUE;
+dialogsUnreadBgMuted: KANAGAWA_COMMENT;
+dialogsUnreadFg: #ffffff;
+
+dialogsBgActive: KANAGAWA_BG_STORM;
+dialogsNameFgActive: KANAGAWA_FG;
+dialogsChatIconFgActive: KANAGAWA_FG;
+dialogsDateFgActive: KANAGAWA_FG;
+dialogsTextFgActive: KANAGAWA_FG_DARK;
+dialogsTextFgServiceActive: KANAGAWA_CYAN;
+dialogsDraftFgActive: KANAGAWA_RED;
+dialogsVerifiedIconBgActive: KANAGAWA_BLUE;
+dialogsVerifiedIconFgActive: #ffffff;
+dialogsSendingIconFgActive: KANAGAWA_YELLOW;
+dialogsSentIconFgActive: KANAGAWA_GREEN;
+dialogsUnreadBgActive: KANAGAWA_BLUE;
+dialogsUnreadBgMutedActive: KANAGAWA_COMMENT;
+dialogsUnreadFgActive: #ffffff;
+
+dialogsBgOver: #1F1F28;
+dialogsNameFgOver: KANAGAWA_FG;
+dialogsChatIconFgOver: KANAGAWA_FG;
+dialogsDateFgOver: KANAGAWA_FG;
+dialogsTextFgOver: KANAGAWA_FG_DARK;
+dialogsTextFgServiceOver: KANAGAWA_CYAN;
+dialogsDraftFgOver: KANAGAWA_RED;
+dialogsVerifiedIconBgOver: KANAGAWA_BLUE;
+dialogsVerifiedIconFgOver: #ffffff;
+dialogsSendingIconFgOver: KANAGAWA_YELLOW;
+dialogsSentIconFgOver: KANAGAWA_GREEN;
+dialogsUnreadBgOver: KANAGAWA_BLUE;
+dialogsUnreadBgMutedOver: KANAGAWA_COMMENT;
+dialogsUnreadFgOver: #ffffff;
+
+dialogsMenuIconFg: KANAGAWA_FG_DARK;
+dialogsMenuIconFgOver: KANAGAWA_FG;
+
+dialogsForwardBg: KANAGAWA_BG_STORM;
+dialogsForwardFg: KANAGAWA_FG;
+
+// Search
+searchedBarBg: KANAGAWA_BG_STORM;
+searchedBarFg: KANAGAWA_FG;
+
+// History
+historyTextInFg: KANAGAWA_FG;
+historyTextOutFg: KANAGAWA_FG;
+historyCaptionInFg: KANAGAWA_FG_DARK;
+historyCaptionOutFg: KANAGAWA_FG_DARK;
+historyFileNameInFg: KANAGAWA_FG;
+historyFileNameOutFg: KANAGAWA_FG;
+historyOutIconFg: KANAGAWA_GREEN;
+historyOutIconFgSelected: KANAGAWA_GREEN;
+historyIconFgInverted: #ffffff;
+historySendingOutIconFg: KANAGAWA_YELLOW;
+historySendingInIconFg: KANAGAWA_YELLOW;
+historySendingInvertedIconFg: KANAGAWA_YELLOW;
+
+// Messages
+msgInBg: KANAGAWA_BG_STORM;
+msgInBgSelected: #223249;
+msgOutBg: #363646;
+msgOutBgSelected: #2D4F67;
+msgSelectOverlay: #7E9CD850;
+msgStickerOverlay: #7E9CD850;
+
+msgInDateFg: KANAGAWA_FG_DARK;
+msgInDateFgSelected: KANAGAWA_FG;
+msgOutDateFg: KANAGAWA_FG_DARK;
+msgOutDateFgSelected: KANAGAWA_FG;
+
+msgServiceFg: KANAGAWA_FG;
+msgServiceBg: #22324980;
+msgServiceBgSelected: #2D4F6780;
+msgInReplyBarColor: KANAGAWA_BLUE;
+msgInReplyBarSelColor: KANAGAWA_BLUE;
+msgOutReplyBarColor: KANAGAWA_BLUE;
+msgOutReplyBarSelColor: KANAGAWA_BLUE;
+msgImgReplyBarColor: KANAGAWA_BLUE;
+msgInServiceFg: KANAGAWA_CYAN;
+msgInServiceFgSelected: KANAGAWA_CYAN;
+msgOutServiceFg: KANAGAWA_CYAN;
+msgOutServiceFgSelected: KANAGAWA_CYAN;
+
+msgInMonoFg: KANAGAWA_GREEN;
+msgOutMonoFg: KANAGAWA_GREEN;
+
+msgInShadow: #00000070;
+msgInShadowSelected: #00000070;
+msgOutShadow: #00000070;
+msgOutShadowSelected: #00000070;
+
+// Files
+msgFile1Bg: KANAGAWA_BLUE;
+msgFile1BgDark: #658594;
+msgFile1BgOver: #7FB4CA;
+msgFile1BgSelected: #658594;
+msgFile2Bg: KANAGAWA_GREEN;
+msgFile2BgDark: #76946A;
+msgFile2BgOver: #98BB6C;
+msgFile2BgSelected: #76946A;
+msgFile3Bg: KANAGAWA_RED;
+msgFile3BgDark: #C34043;
+msgFile3BgOver: #E46876;
+msgFile3BgSelected: #C34043;
+msgFile4Bg: KANAGAWA_YELLOW;
+msgFile4BgDark: #DCA561;
+msgFile4BgOver: #E6C384;
+msgFile4BgSelected: #DCA561;
+
+msgFileInBg: KANAGAWA_BLUE;
+msgFileInBgOver: #7FB4CA;
+msgFileInBgSelected: #658594;
+msgFileOutBg: KANAGAWA_BLUE;
+msgFileOutBgOver: #7FB4CA;
+msgFileOutBgSelected: #658594;
+
+msgFileThumbLinkInFg: KANAGAWA_BLUE;
+msgFileThumbLinkInFgSelected: KANAGAWA_BLUE;
+msgFileThumbLinkOutFg: KANAGAWA_BLUE;
+msgFileThumbLinkOutFgSelected: KANAGAWA_BLUE;
+
+historyFileInIconFg: KANAGAWA_FG;
+historyFileInIconFgSelected: KANAGAWA_FG;
+historyFileOutIconFg: KANAGAWA_FG;
+historyFileOutIconFgSelected: KANAGAWA_FG;
+historyFileThumbIconFg: KANAGAWA_FG;
+historyFileThumbIconFgSelected: KANAGAWA_FG;
+
+historyFileInRadialFg: KANAGAWA_BLUE;
+historyFileInRadialFgSelected: KANAGAWA_BLUE;
+historyFileOutRadialFg: KANAGAWA_BLUE;
+historyFileOutRadialFgSelected: KANAGAWA_BLUE;
+historyFileThumbRadialFg: KANAGAWA_BLUE;
+historyFileThumbRadialFgSelected: KANAGAWA_BLUE;
+
+// Media
+mediaInFg: KANAGAWA_FG_DARK;
+mediaInFgSelected: KANAGAWA_FG;
+mediaOutFg: KANAGAWA_FG_DARK;
+mediaOutFgSelected: KANAGAWA_FG;
+
+msgDateImgFg: #ffffff;
+msgDateImgBg: #00000060;
+msgDateImgBgOver: #00000080;
+msgDateImgBgSelected: #00000080;
+
+// Waveform
+msgWaveformInActive: KANAGAWA_BLUE;
+msgWaveformInActiveSelected: KANAGAWA_BLUE;
+msgWaveformInInactive: KANAGAWA_COMMENT;
+msgWaveformInInactiveSelected: KANAGAWA_COMMENT;
+msgWaveformOutActive: KANAGAWA_BLUE;
+msgWaveformOutActiveSelected: KANAGAWA_BLUE;
+msgWaveformOutInactive: KANAGAWA_COMMENT;
+msgWaveformOutInactiveSelected: KANAGAWA_COMMENT;
+
+// Compose
+historyComposeAreaBg: #16161D;
+historyComposeAreaFg: KANAGAWA_FG;
+historyComposeAreaFgService: KANAGAWA_FG_DARK;
+historyComposeIconFg: KANAGAWA_BLUE;
+historyComposeIconFgOver: #7FB4CA;
+historyComposeIconFgActive: KANAGAWA_BLUE;
+historySendIconFg: KANAGAWA_BLUE;
+historySendIconFgOver: #7FB4CA;
+
+historyComposeButtonBg: #16161D;
+historyComposeButtonBgOver: #1F1F28;
+historyComposeButtonBgRipple: #2A2A37;
+historyComposeButtonBgActive: #16161D;
+
+historyReplyBg: #16161D;
+historyReplyIconFg: KANAGAWA_BLUE;
+historyReplyCancelFg: KANAGAWA_FG_DARK;
+historyReplyCancelFgOver: KANAGAWA_FG;
+
+historyPinnedBg: #16161D;
+
+// Peer names
+historyPeer1NameFg: KANAGAWA_RED;
+historyPeer1UserpicBg: KANAGAWA_RED;
+historyPeer2NameFg: KANAGAWA_GREEN;
+historyPeer2UserpicBg: KANAGAWA_GREEN;
+historyPeer3NameFg: KANAGAWA_YELLOW;
+historyPeer3UserpicBg: KANAGAWA_YELLOW;
+historyPeer4NameFg: KANAGAWA_BLUE;
+historyPeer4UserpicBg: KANAGAWA_BLUE;
+historyPeer5NameFg: KANAGAWA_PURPLE;
+historyPeer5UserpicBg: KANAGAWA_PURPLE;
+historyPeer6NameFg: KANAGAWA_PURPLE;
+historyPeer6UserpicBg: KANAGAWA_PURPLE;
+historyPeer7NameFg: KANAGAWA_CYAN;
+historyPeer7UserpicBg: KANAGAWA_CYAN;
+historyPeer8NameFg: KANAGAWA_ORANGE;
+historyPeer8UserpicBg: KANAGAWA_ORANGE;
+historyPeerUserpicFg: #ffffff;
+
+// Scrollbar
+historyScrollBarBg: #72716950;
+historyScrollBarBgOver: #727169;
+historyScrollBg: #1F1F2800;
+historyScrollBgOver: #1F1F2800;
+
+// To down
+historyToDownBg: KANAGAWA_BG_STORM;
+historyToDownBgOver: #223249;
+historyToDownBgRipple: #363646;
+historyToDownFg: #ffffff;
+historyToDownFgOver: #ffffff;
+historyToDownShadow: #00000050;
+
+// Unread
+historyUnreadBarBg: KANAGAWA_BG_STORM;
+historyUnreadBarBorder: KANAGAWA_BLUE;
+historyUnreadBarFg: #ffffff;
+
+// Forward
+historyForwardChooseBg: KANAGAWA_BG_STORM;
+historyForwardChooseFg: KANAGAWA_FG;
+
+// Contacts
+contactsBg: KANAGAWA_BG;
+contactsBgOver: KANAGAWA_BG_STORM;
+contactsNameFg: KANAGAWA_FG;
+contactsStatusFg: KANAGAWA_FG_DARK;
+contactsStatusFgOver: KANAGAWA_FG;
+contactsStatusFgOnline: KANAGAWA_GREEN;
+
+// Checkbox
+checkboxFg: KANAGAWA_COMMENT;
+
+// Slider
+sliderBgInactive: KANAGAWA_COMMENT;
+sliderBgActive: KANAGAWA_BLUE;
+
+// Tooltip
+tooltipBg: KANAGAWA_BG_STORM;
+tooltipFg: KANAGAWA_FG;
+tooltipBorderFg: #363646;
+
+// Emoji
+emojiPanBg: #16161D;
+emojiPanCategories: #16161D;
+emojiPanHeaderBg: #16161D;
+emojiPanHeaderFg: KANAGAWA_FG;
+
+// Sticker
+stickerPanDeleteBg: KANAGAWA_RED;
+stickerPanDeleteFg: #ffffff;
+stickerPreviewBg: #1F1F2880;
+
+// Mediaview
+mediaviewBg: #1F1F2880;
+mediaviewVideoBg: #1F1F2880;
+mediaviewControlBg: #00000080;
+mediaviewControlFg: #ffffff;
+mediaviewCaptionBg: #1F1F2890;
+mediaviewCaptionFg: #ffffff;
+mediaviewTextLinkFg: KANAGAWA_BLUE;
+mediaviewSaveMsgBg: KANAGAWA_BG_STORM;
+mediaviewSaveMsgFg: KANAGAWA_FG;
+mediaviewPlaybackActive: KANAGAWA_BLUE;
+mediaviewPlaybackActiveOver: #7FB4CA;
+mediaviewPlaybackInactive: KANAGAWA_COMMENT;
+mediaviewPlaybackInactiveOver: KANAGAWA_FG_DARK;
+mediaviewPlaybackIconFg: #ffffff;
+mediaviewPlaybackIconFgOver: #ffffff;
+mediaviewPlaybackProgressFg: #ffffff;
+mediaviewTransparentBg: #ffffff;
+mediaviewTransparentFg: #C8C093;
+
+mediaviewFileBg: KANAGAWA_BG;
+mediaviewFileNameFg: KANAGAWA_FG;
+mediaviewFileSizeFg: KANAGAWA_FG_DARK;
+mediaviewFileRedCornerFg: KANAGAWA_RED;
+mediaviewFileYellowCornerFg: KANAGAWA_YELLOW;
+mediaviewFileGreenCornerFg: KANAGAWA_GREEN;
+mediaviewFileBlueCornerFg: KANAGAWA_BLUE;
+mediaviewFileExtFg: #ffffff;
+
+mediaviewMenuBg: KANAGAWA_BG_STORM;
+mediaviewMenuBgOver: #223249;
+mediaviewMenuBgRipple: #363646;
+mediaviewMenuFg: KANAGAWA_FG;
+
+// Media player
+mediaPlayerBg: KANAGAWA_BG_STORM;
+mediaPlayerActiveFg: KANAGAWA_BLUE;
+mediaPlayerInactiveFg: KANAGAWA_COMMENT;
+mediaPlayerDisabledFg: KANAGAWA_COMMENT;
+
+// Notifications
+notificationBg: KANAGAWA_BG_STORM;
+notificationSampleUserpicFg: KANAGAWA_FG_DARK;
+notificationSampleCloseFg: KANAGAWA_FG_DARK;
+notificationSampleTextFg: KANAGAWA_FG;
+notificationSampleNameFg: KANAGAWA_FG;
+notificationsBoxMonitorFg: KANAGAWA_FG_DARK;
+notificationsBoxScreenBg: KANAGAWA_BG;
+
+// Main menu
+mainMenuBg: #16161D;
+mainMenuCoverBg: KANAGAWA_BLUE;
+mainMenuCoverFg: #ffffff;
+
+// Intro
+introBg: KANAGAWA_BG;
+introTitleFg: KANAGAWA_FG;
+introDescriptionFg: KANAGAWA_FG_DARK;
+introErrorFg: KANAGAWA_RED;
+introCoverTopBg: KANAGAWA_BLUE;
+introCoverBottomBg: KANAGAWA_PURPLE;
+introCoverIconsFg: #ffffff;
+introCoverPlaneTrace: #ffffff;
+introCoverPlaneInner: #ffffff;
+introCoverPlaneOuter: #ffffff;
+introCoverPlaneTop: #ffffff;
+
+// Overview
+overviewCheckBg: #00000000;
+overviewCheckFg: KANAGAWA_BG;
+overviewCheckFgActive: KANAGAWA_BLUE;
+overviewPhotoSelectOverlay: #7E9CD850;
+
+// Profile
+profileStatusFgOver: KANAGAWA_FG;
+profileVerifiedCheckBg: KANAGAWA_BLUE;
+profileVerifiedCheckFg: #ffffff;
+profileAdminStartFg: KANAGAWA_YELLOW;
+
+// Photo crop
+photoCropFadeBg: #00000080;
+photoCropPointFg: #ffffff;
+
+// Report spam
+reportSpamBg: KANAGAWA_BG_STORM;
+reportSpamFg: KANAGAWA_FG;
+
+// Scrollbar
+scrollBarBg: #72716950;
+scrollBarBgOver: #727169;
+scrollBg: #1F1F2800;
+scrollBgOver: #1F1F2800;
+
+// Small icons
+smallCloseIconFg: KANAGAWA_FG_DARK;
+smallCloseIconFgOver: KANAGAWA_FG;
+
+// Radial
+radialBg: #00000050;
+radialFg: #ffffff;
+
+// Image
+imageBg: KANAGAWA_BG;
+imageBgTransparent: #ffffff;
+
+// Toast
+toastBg: KANAGAWA_BG_STORM;
+toastFg: KANAGAWA_FG;
+
+// Slide
+slideFadeOutBg: KANAGAWA_BG;
+slideFadeOutShadowFg: #00000030;
+
+// Shadow
+shadowFg: #00000070;
+
+// Bot keyboard and Inline Buttons (including Reactions and Discuss)
+msgBotKbBg: #2D4F67;
+msgBotKbColor: KANAGAWA_FG;
+msgBotKbOverBgAdd: #36566F;
+msgBotKbIconFg: KANAGAWA_FG;
+msgBotKbRippleBg: #54546D;
+
+// Additional Inline Button Parameters
+msgBotKbDisabledBg: #2A2A37;
+msgBotKbDisabledColor: KANAGAWA_COMMENT;
+msgBotKbDownBg: #2D4F67;
+msgBotKbDownColor: KANAGAWA_FG;
+
+// Channel Reactions and Discussion Buttons
+historyReactionsInlineIconFg: KANAGAWA_FG;
+historyReactionsInlineIconFgSelected: KANAGAWA_BLUE;
+historyReactionsInlineBg: #363646;
+historyReactionsInlineBgOver: #2D4F67;
+historyReactionsInlineBgSelected: KANAGAWA_BLUE;
+
+// Comments/Discussion Button
+historyCommentsButtonBg: #363646;
+historyCommentsButtonBgOver: #2D4F67;
+historyCommentsButtonBgRipple: #36566F;
+historyCommentsButtonFg: KANAGAWA_FG;
+historyCommentsButtonFgOver: KANAGAWA_FG;
+
+// Members
+membersAboutLimitFg: KANAGAWA_FG_DARK;

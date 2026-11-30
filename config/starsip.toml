@@ -1,0 +1,340 @@
+format = """
+[](red)\
+$os\
+$username\
+[█](bg:peach fg:red)\
+$directory\
+[█](bg:yellow fg:peach)\
+$git_branch\
+$git_status\
+[█](fg:yellow bg:green)\
+$c\
+$cpp\
+[█](fg:green bg:sapphire)\
+$rust\
+$zig\
+[█](fg:sapphire bg:lavender)\
+$time\
+[ ](fg:lavender)\
+$cmd_duration\
+$line_break$character"""
+
+palette = 'gruvbox_material_hard'
+# palette = 'kanagawa'
+# palette = "catppuccin_mocha"
+
+[os]
+disabled = false
+style = "bg:red fg:crust"
+
+[os.symbols]
+Windows = ""
+Ubuntu = "󰕈"
+SUSE = ""
+Raspbian = "󰐿"
+Mint = "󰣭"
+Macos = "󰀵"
+Manjaro = ""
+Linux = "󰌽"
+Gentoo = "󰣨"
+Fedora = "󰣛"
+Alpine = ""
+Amazon = ""
+Android = ""
+AOSC = ""
+Arch = "󰣇"
+Artix = ""
+CentOS = ""
+NixOS = ""
+Debian = "󰣚"
+Redhat = "󱄛"
+RedHatEnterprise = "󱄛"
+
+[username]
+show_always = true
+style_user = "bg:red fg:crust"
+style_root = "bg:red fg:crust"
+format = '[ $user]($style)'
+
+[directory]
+style = "bg:peach fg:crust"
+format = "[ $path ]($style)"
+truncation_length = 3
+truncation_symbol = "…/"
+
+[directory.substitutions]
+"Documents" = "󰈙 "
+"Downloads" = " "
+"Music" = "󰝚 "
+"Pictures" = " "
+"Developer" = "󰲋 "
+
+[git_branch]
+symbol = ""
+style = "bg:yellow"
+format = '[[ $symbol $branch ](fg:crust bg:yellow)]($style)'
+
+[git_status]
+style = "bg:yellow"
+format = '[[($all_status$ahead_behind )](fg:crust bg:yellow)]($style)'
+
+[nodejs]
+symbol = ""
+style = "bg:green"
+format = '[[ $symbol( $version) ](fg:crust bg:green)]($style)'
+
+[c]
+symbol = " "
+style = "bg:green"
+format = '[[ $symbol( $version) ](fg:crust bg:green)]($style)'
+
+[cpp]
+symbol = " "
+style = "bg:color_blue"
+format = '[[ $symbol( $version) ](fg:color_fg0 bg:color_blue)]($style)'
+
+[rust]
+symbol = ""
+style = "bg:green"
+format = '[[ $symbol( $version) ](fg:crust bg:sapphire)]($style)'
+
+[golang]
+symbol = ""
+style = "bg:green"
+format = '[[ $symbol( $version) ](fg:crust bg:green)]($style)'
+
+[php]
+symbol = ""
+style = "bg:green"
+format = '[[ $symbol( $version) ](fg:crust bg:green)]($style)'
+
+[java]
+symbol = " "
+style = "bg:green"
+format = '[[ $symbol( $version) ](fg:crust bg:green)]($style)'
+
+[kotlin]
+symbol = ""
+style = "bg:green"
+format = '[[ $symbol( $version) ](fg:crust bg:green)]($style)'
+
+[haskell]
+symbol = ""
+style = "bg:green"
+format = '[[ $symbol( $version) ](fg:crust bg:green)]($style)'
+
+[python]
+symbol = ""
+style = "bg:green"
+format = '[[ $symbol( $version)(\(#$virtualenv\)) ](fg:crust bg:green)]($style)'
+
+[docker_context]
+symbol = ""
+style = "bg:sapphire"
+format = '[[ $symbol( $context) ](fg:crust bg:sapphire)]($style)'
+
+[conda]
+symbol = "  "
+style = "fg:crust bg:sapphire"
+format = '[$symbol$environment ]($style)'
+ignore_base = false
+
+[zig]
+symbol = ""
+style = "fg:crust bg:yellow"
+format = '[[ $symbol( $version) ](fg:crust bg:sapphire)]($style)'
+
+[time]
+disabled = false
+time_format = "%R"
+style = "bg:lavender"
+format = '[[  $time ](fg:crust bg:lavender)]($style)'
+
+[line_break]
+disabled = false
+
+[character]
+disabled = false
+
+success_symbol = "[❯](red)[❯](yellow)[❯](green)"
+error_symbol = "[❯](red)[❯](red)[❯](red)"
+vicmd_symbol = "[❮](green)[❮](yellow)[❮](red)"
+vimcmd_replace_one_symbol = '[❮](purple)[❮](yellow)[❮](red)'
+vimcmd_replace_symbol = '[❮](purple)[❮](yellow)[❮](red)'
+vimcmd_visual_symbol = '[❮](yellow)[❮](yellow)[❮](red)'
+
+[cmd_duration]
+show_milliseconds = false
+format = " took $duration"
+style = "bg:lavender"
+disabled = false
+show_notifications = false
+min_time_to_notify = 45000
+
+[palettes.gruvbox_material_hard]
+rosewater = "#ea6962" # red
+flamingo = "#ea6962"  # red
+pink = "#d3869b"      # purple
+mauve = "#d3869b"     # purple
+red = "#ea6962"       # red
+maroon = "#e78a4e"    # orange
+peach = "#e78a4e"     # orange
+yellow = "#d8a657"    # yellow
+green = "#a9b665"     # green
+teal = "#89b482"      # aqua
+sky = "#89b482"       # aqua
+sapphire = "#7daea3"  # blue
+blue = "#7daea3"      # blue
+lavender = "#d3869b"  # purple
+text = "#d4be98"      # fg0
+subtext1 = "#ddc7a1"  # fg1
+subtext0 = "#a89984"  # grey2
+overlay2 = "#928374"  # grey1
+overlay1 = "#7c6f64"  # grey0
+overlay0 = "#665c54"  # bg5
+surface2 = "#504945"  # bg4
+surface1 = "#3c3836"  # bg3
+surface0 = "#32302f"  # bg2
+base = "#1d2021"      # bg0 (hard)
+mantle = "#141617"    # bg_dim
+crust = "#0e1010"     # darker crust
+
+[palettes.kanagawa]
+rosewater = "#d27e99" # sakuraPink
+flamingo = "#e46876"  # waveRed
+pink = "#d27e99"      # sakuraPink
+mauve = "#957fb8"     # oniViolet
+red = "#c34043"       # autumnRed
+maroon = "#ff5d62"    # peachRed
+peach = "#ffa066"     # surimiOrange
+yellow = "#e6c384"    # carpYellow
+green = "#98bb6c"     # springGreen
+teal = "#7aa89f"      # waveAqua2
+sky = "#a3d4d5"       # lightBlue
+sapphire = "#7fb4ca"  # springBlue
+blue = "#7e9cd8"      # crystalBlue
+lavender = "#9cabca"  # springViolet2
+text = "#dcd7ba"      # fujiWhite
+subtext1 = "#c8c093"  # oldWhite
+subtext0 = "#a6a69c"  # dragonGray
+overlay2 = "#938aa9"  # springViolet1
+overlay1 = "#727169"  # fujiGray
+overlay0 = "#717c7c"  # katanaGray
+surface2 = "#54546d"  # sumiInk4
+surface1 = "#363646"  # sumiInk3
+surface0 = "#2a2a37"  # sumiInk2
+base = "#1f1f28"      # sumiInk1
+mantle = "#16161d"    # sumiInk0
+crust = "#0f0f15"
+
+[palettes.catppuccin_mocha]
+rosewater = "#f5e0dc"
+flamingo = "#f2cdcd"
+pink = "#f5c2e7"
+mauve = "#cba6f7"
+red = "#f38ba8"
+maroon = "#eba0ac"
+peach = "#fab387"
+yellow = "#f9e2af"
+green = "#a6e3a1"
+teal = "#94e2d5"
+sky = "#89dceb"
+sapphire = "#74c7ec"
+blue = "#89b4fa"
+lavender = "#b4befe"
+text = "#cdd6f4"
+subtext1 = "#bac2de"
+subtext0 = "#a6adc8"
+overlay2 = "#9399b2"
+overlay1 = "#7f849c"
+overlay0 = "#6c7086"
+surface2 = "#585b70"
+surface1 = "#45475a"
+surface0 = "#313244"
+base = "#1e1e2e"
+mantle = "#181825"
+crust = "#11111b"
+
+[palettes.catppuccin_frappe]
+rosewater = "#f2d5cf"
+flamingo = "#eebebe"
+pink = "#f4b8e4"
+mauve = "#ca9ee6"
+red = "#e78284"
+maroon = "#ea999c"
+peach = "#ef9f76"
+yellow = "#e5c890"
+green = "#a6d189"
+teal = "#81c8be"
+sky = "#99d1db"
+sapphire = "#85c1dc"
+blue = "#8caaee"
+lavender = "#babbf1"
+text = "#c6d0f5"
+subtext1 = "#b5bfe2"
+subtext0 = "#a5adce"
+overlay2 = "#949cbb"
+overlay1 = "#838ba7"
+overlay0 = "#737994"
+surface2 = "#626880"
+surface1 = "#51576d"
+surface0 = "#414559"
+base = "#303446"
+mantle = "#292c3c"
+crust = "#232634"
+
+[palettes.catppuccin_latte]
+rosewater = "#dc8a78"
+flamingo = "#dd7878"
+pink = "#ea76cb"
+mauve = "#8839ef"
+red = "#d20f39"
+maroon = "#e64553"
+peach = "#fe640b"
+yellow = "#df8e1d"
+green = "#40a02b"
+teal = "#179299"
+sky = "#04a5e5"
+sapphire = "#209fb5"
+blue = "#1e66f5"
+lavender = "#7287fd"
+text = "#4c4f69"
+subtext1 = "#5c5f77"
+subtext0 = "#6c6f85"
+overlay2 = "#7c7f93"
+overlay1 = "#8c8fa1"
+overlay0 = "#9ca0b0"
+surface2 = "#acb0be"
+surface1 = "#bcc0cc"
+surface0 = "#ccd0da"
+base = "#eff1f5"
+mantle = "#e6e9ef"
+crust = "#dce0e8"
+
+[palettes.catppuccin_macchiato]
+rosewater = "#f4dbd6"
+flamingo = "#f0c6c6"
+pink = "#f5bde6"
+mauve = "#c6a0f6"
+red = "#ed8796"
+maroon = "#ee99a0"
+peach = "#f5a97f"
+yellow = "#eed49f"
+green = "#a6da95"
+teal = "#8bd5ca"
+sky = "#91d7e3"
+sapphire = "#7dc4e4"
+blue = "#8aadf4"
+lavender = "#b7bdf8"
+text = "#cad3f5"
+subtext1 = "#b8c0e0"
+subtext0 = "#a5adcb"
+overlay2 = "#939ab7"
+overlay1 = "#8087a2"
+overlay0 = "#6e738d"
+surface2 = "#5b6078"
+surface1 = "#494d64"
+surface0 = "#363a4f"
+base = "#24273a"
+mantle = "#1e2030"
+crust = "#181926"

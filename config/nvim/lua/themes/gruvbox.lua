@@ -3,7 +3,8 @@
 require('gruvbox-material').setup({
     italics = true,             -- enable italics in general
     contrast = "hard",        -- set contrast, can be any of "hard", "medium", "soft"
-    
+    variant = "material",
+
     comments = {
         italics = true,           -- enable italic comments
     },
@@ -31,8 +32,8 @@ require("gruvbox").setup({
     extend_background_behind_borders = false,
   
     enable = {
-        terminal = false,
-        migrations = false,        -- Handle deprecated options automatically
+        terminal = true,
+        migrations = true,        -- Handle deprecated options automatically
         devicons = false,          -- Theming devicons with gruvbox
         lualine = false,
     },
@@ -123,3 +124,64 @@ require("gruvbox").setup({
 -- })
 
 vim.cmd([[colorscheme gruvbox]])
+
+-- В neo-tree для gruvbox / gruvbox-material:
+-- иконки папок оранжевые, а названия папок рядом с ними — зелёные.
+-- В остальных темах цвета остаются такими, как задаёт сама тема.
+local function gruvbox_folder_colors()
+    local scheme = vim.g.colors_name
+    if not scheme then
+        return nil
+    end
+
+    if scheme == "gruvbox-material" then
+        local ok, colors = pcall(require, "gruvbox-material.colors")
+        if ok then
+            local palette = colors.get(vim.o.background, "medium")
+            if palette.orange and palette.green then
+                return { icon = palette.orange, name = palette.green }
+            end
+        end
+        -- запасной вариант, если внутренний API темы изменится
+        if vim.o.background == "light" then
+            return { icon = "#c35e0a", name = "#6c782e" }
+        end
+        return { icon = "#e78a4e", name = "#a9b665" }
+    end
+
+    if scheme:match("^gruvbox") then
+        local ok, palette = pcall(require, "gruvbox.palette")
+        if ok and palette.orange_lite and palette.green_lite then
+            return { icon = palette.orange_lite, name = palette.green_lite }
+        end
+        if vim.o.background == "light" then
+            return { icon = "#AF3A03", name = "#6D680D" }
+        end
+        return { icon = "#FE8019", name = "#B8BB26" }
+    end
+
+    return nil
+end
+
+local function apply_folder_colors()
+    local colors = gruvbox_folder_colors()
+    if not colors then
+        return
+    end
+
+    vim.api.nvim_set_hl(0, "NeoTreeDirectoryIcon", { fg = colors.icon })
+    vim.api.nvim_set_hl(0, "NeoTreeDirectoryName", { fg = colors.name })
+    vim.api.nvim_set_hl(0, "NeoTreeRootName", { fg = colors.name, bold = true, italic = true })
+    -- иконки файлов без devicon раньше наследовали зелёный из Directory,
+    -- оставляем их зелёными, чтобы оранжевыми были только папки
+    vim.api.nvim_set_hl(0, "NeoTreeFileIcon", { link = "Directory" })
+end
+
+vim.api.nvim_create_autocmd("ColorScheme", {
+    group = vim.api.nvim_create_augroup("GruvboxOrangeFolders", { clear = true }),
+    pattern = { "gruvbox", "gruvbox-*", "gruvbox-material" },
+    callback = apply_folder_colors,
+})
+
+-- Применить сразу к теме, которая загружена при старте.
+vim.schedule(apply_folder_colors)
