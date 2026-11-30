@@ -15,10 +15,12 @@ require("modules.wokrspaces-and-window-rules")
 -- themes
 -- For Noctalia Color templates
 require("noctalia").apply_theme()
-require("modules.themes.catppuccin")
-require("modules.themes.gruvbox")
-require("modules.themes.kanagawa")
-require("modules.themes.tokyonight")
+-- require("modules.themes.catppuccin")
+-- require("modules.themes.gruvbox")
+-- require("modules.themes.kanagawa").apply_theme()
+-- require("modules.themes.tokyonight").apply_theme()
+-- require("modules.themes.old-hyprland")
+
 
 ------------------
 ---- MONITORS ----
