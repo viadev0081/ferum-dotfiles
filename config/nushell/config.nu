@@ -1,6 +1,3 @@
-source ~/.config/nushell/catppuccin_mocha.nu
-
-# aliases
 alias nv = nvim
 alias dnv = sudo nvim
 alias v = vim
@@ -10,3 +7,7 @@ alias ff = fastfetch
 alias nf = neofetch
 alias yz = yazi
 alias lg = lazygit
+
+source ~/.config/nushell/zoxide.nu
+# source ~/.config/nushell/catppuccin.nu
+source ~/.config/nushell/prompt.nu

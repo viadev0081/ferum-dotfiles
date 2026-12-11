@@ -1,7 +1,11 @@
-/* Catppuccin Mocha */
+/* Catppuccin Mocha
 @import url("./styles/mocha.css");
+*/
 
-/* TokyoNight 
+/* Old Catppuccin Mocha */
+@import url("./styles/old-mocha.css");
+
+/* TokyoNight
 * @import url("./styles/tokyo-night.css");
 * */
 
@@ -17,7 +21,7 @@
 @import url("./styles/gruvbox.css");
 */
 
-/* Kanagawa Wave 
+/* Kanagawa Wave
 @import url("./styles/kanagawa.css");
 */
 

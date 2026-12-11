@@ -1,25 +1,25 @@
 require("catppuccin").setup({
-    flavour = "auto", 
-    background = { 
+    flavour = "auto",
+    background = {
         light = "latte",
         dark = "mocha",
     },
     float = {
-        transparent = false, 
-        solid = false, 
+        transparent = false,
+        solid = false,
     },
-    show_end_of_buffer = false, 
-    term_colors = false, 
+    show_end_of_buffer = false,
+    term_colors = false,
     dim_inactive = {
-        enabled = false, 
+        enabled = false,
         shade = "dark",
-        percentage = 0.15, 
+        percentage = 0.15,
     },
-    no_italic = false, 
+    no_italic = false,
     no_bold = false,
-    no_underline = false, 
-    styles = { 
-        comments = { "italic" }, 
+    no_underline = false,
+    styles = {
+        comments = { "italic" },
         conditionals = {},
         loops = {},
         functions = {},
@@ -31,9 +31,9 @@ require("catppuccin").setup({
         properties = {},
         types = {},
         operators = {},
-        
+
     },
-    lsp_styles = { 
+    lsp_styles = {
         virtual_text = {
             errors = { "italic" },
             hints = { "italic" },
@@ -59,13 +59,13 @@ require("catppuccin").setup({
         }
     end,
     -- highlight_overrides = {
-    --    mocha = function(mocha) 
+    --    mocha = function(mocha)
     --        return {
     --            Normal = { bg = mocha.mantle },
     --            NormalFloat = { bg = mocha.mantle },
     --            NvimTree = { bg = mocha.mantle }
     --        }
-    --    end 
+    --    end
     --},
     default_integrations = true,
     auto_integrations = false,
@@ -84,22 +84,22 @@ require("catppuccin").setup({
         },
         lualine = {
             all = function(colors)
-            
+
                 ---@type CtpIntegrationLualineOverride
                 return {
-                    normal = { 
-                        a = { bg = colors.lavender, gui = "italic" },
-                        b = { fg = colors.lavender },
+                    normal = {
+                        a = { bg = colors.blue, gui = "italic" },
+                        b = { fg = colors.blue },
                     }
                 }
             end,
-            macchiato = { 
-                normal = { 
+            macchiato = {
+                normal = {
                     a = { bg = "#abcdef" },
                 }
             },
         },
-    }          
+    }
 })
 
 vim.cmd([[colorscheme catppuccin]])

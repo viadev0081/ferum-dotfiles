@@ -3,7 +3,7 @@ require('core.plugins')
 require('core.mappings')
 require('core.options')
 
--- темы 
+-- темы
 require('themes.ayu')
 require('themes.catppuccin')
 require('themes.kanagawa')
@@ -24,8 +24,8 @@ require('plugins.barbecue')
 require('plugins.bufferline')
 require('plugins.cmp')
 require('plugins.dapui')
-require('plugins.dashboard-doom')
---- Or: require('plugins.dashboard-hyper') ---
+-- require('plugins.dashboard-doom')
+require('plugins.dashboard-hyper')
 require('plugins.icons')
 require('plugins.lualine')
 require('plugins.mason')
